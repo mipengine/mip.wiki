@@ -113,7 +113,7 @@ MIP 与其他框架（除zepto和jquery）及其组件不能结合使用。交�
 cookie可以使用`<mip-access>`组件实现，使用方法见博客[《MIP ACCESS细节剖析》](http://www.cnblogs.com/mipengine/p/mip-access.html)。
 
 #### 3.11 MIP的统计功能如何实现的?
-目前我们提供[百度统计](https://www.mipengine.org/doc/3-widget/3-customize-widget/stats-baidu-widget.html)，[天润统计](https://www.mipengine.org/doc/3-widget/3-customize-widget/stats-tianrun-widget.html)，第三方站长开发的 [cnzz 统计](https://github.com/mipengine/mip-extensions/tree/master/mip-stats-cnzz)，还有 [mip-pix 自定义统计](https://www.mipengine.org/doc/3-widget/2-inner-widget/pix-widget.html)。在页面中引入相应的组件就可以实现统计功能。
+目前我们提供[百度统计](https://www.mipengine.org/doc/3-widget/3-customize-widget/stats-baidu-widget.html)，[天润统计](https://www.mipengine.org/doc/3-widget/3-customize-widget/stats-tianrun-widget.html)，第三方站长开发的 [cnzz 统计](https://github.com/mipengine/mip-extensions/tree/master/src/mip-stats-cnzz)，还有 [mip-pix 自定义统计](https://www.mipengine.org/doc/3-widget/2-inner-widget/pix-widget.html)。在页面中引入相应的组件就可以实现统计功能。
 
 #### 3.12 与服务端异步交互请求如何发出，如AJAX，官方提供了什么组件？
 与服务端的交互请求比较个性化，需要自行[封装组件](https://www.mipengine.org/doc/2-tech/4-mip-widget.html)，在组件中可以用 fetch 自行实现。文档请见[官网](https://www.mipengine.org/doc/3-widget/6-help/1-introduce.html)。示例： 
