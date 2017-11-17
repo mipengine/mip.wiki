@@ -191,6 +191,10 @@ Disallow: /mip/
 #### 4.7 MIP 页面提交给百度收录后，为什么有些会被转码？
 由于广告不符合百度规范。MIP页面跟普通页面性质相同，都是可访问的html页面。百度搜索会将质量较低的页面转码，无论是否是MIP页面都会被转码。如果您的页面被转码，请参考[《百度移动搜索落地页体验白皮书——广告篇》](http://zhanzhang.baidu.com/college/documentinfo?id=978) 修改页面内广告的投放。
 
+#### 4.8 为什么在搜索生效后，百度统计看不到数据？
+1. 百度统计组件使用：查看浏览器请求，如果有hm.gif请求发出，则说明百度统计组件使用正确。
+2. 百度统计后台使用：如果不添加筛选项，是可以统计到全部页面流量的，包括直接访问MIP页和MIP-Cache页面。MIP-Cache流量URL有`mipcdn.com`或`mipcache.bdstatic.com`的特点，筛选可见。注意不能筛选`m.baidu.com`。
+
 > 百度搜索相关问题，可以通过百度站长平台的 [反馈入口](http://zhanzhang.baidu.com/feedback/index?type=1180&name=MIP%E5%BC%95%E5%85%A5) 反馈。
 
 <h3 id="no5">五、MIPCache</h3>
