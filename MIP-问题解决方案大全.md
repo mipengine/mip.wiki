@@ -31,7 +31,7 @@ MIP 页面是可以独立运行的，可以在浏览器中通过 url 直接访�
 MIP 是有回退机制的，MIP 访问出问题后，会直接回到原来的 H5 页面；不会影响权重，MIP 会更被认可和优先。
 
 #### 1.8 MIP 可以加什么样的广告？
-MIP 既可以加入百度联盟广告，也可以加入第三方广告。
+MIP 既可以加入[百度联盟广告](https://www.mipengine.org/examples/mip-ad/mip-ad.html)，也可以开发[个性化MIP组件](https://www.mipengine.org/doc/2-tech/4-mip-widget.html)，引入第三方广告。
 
 #### 1.9 MIP 是否开源？
 MIP 核心代码和组件都是开源的，欢迎交流讨论。
